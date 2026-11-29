@@ -91,6 +91,16 @@ test('coffee sample card is labeled as a sample and opens the sample site', asyn
   await expect(page.getByText('Little Bend Coffee is a made-up business')).toBeVisible();
 });
 
+test('farm demo card is labeled as a demo and opens the demo site', async ({ page }) => {
+  await page.goto('/');
+  const card = page.locator('#work .work-card').filter({ hasText: 'Johnson Heritage' });
+  await expect(card.getByText('Demo concept')).toBeVisible();
+  const link = card.getByRole('link', { name: 'Johnson Heritage Land & Livestock' });
+  await expect(link).toHaveAttribute('href', 'demos/jhll-farm/');
+  await page.goto('/demos/jhll-farm/');
+  await expect(page.getByText("This is not the farm's live website")).toBeVisible();
+});
+
 test('share card and favicons are present', async ({ page, request }) => {
   await page.goto('/');
   await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', 'https://iowacitywebsiteguy.com/share.png');
