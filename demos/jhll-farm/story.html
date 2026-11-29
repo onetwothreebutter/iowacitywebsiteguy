@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our story | Johnson Heritage Land &amp; Livestock (demo)</title>
+<meta name="description" content="The story of Johnson Heritage Land & Livestock: sixth generation on land farmed since 1858."><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}
+:root{--g:#33492f;--r:#9c4326;--kraft:#c9b592;--paper:#fbf6ea;--ink:#2e2a22;--mut:#5d564a;--line:#b8ab8f}
+html{scroll-behavior:smooth}
+body{background:var(--kraft);color:var(--ink);font-family:Lora,Georgia,serif;font-size:17px;line-height:1.6;padding-bottom:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px}
+.demo{background:#fff7e0;color:#8a5a00;font:italic 13px/1.4 Inter,sans-serif;text-align:center;padding:7px 14px;border-bottom:1px dashed #d9a93c}
+.todo{display:block;margin-top:8px;font:italic 13.5px/1.4 Inter,sans-serif;color:#8a5a00;background:#fff7e0;border:1px dashed #d9a93c;border-radius:6px;padding:6px 10px}
+.top{background:var(--g);color:#efe7d3;position:sticky;top:0;z-index:5}
+.bar-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.logo{font-weight:600;font-size:19px;text-decoration:none;line-height:1.2}
+.logo small{font-family:Caveat,cursive;font-size:20px;color:#e6c98a;font-weight:500;margin-left:6px;white-space:nowrap}
+nav{display:flex;align-items:center;gap:18px;font:500 14.5px Inter,sans-serif}
+nav a{text-decoration:none;white-space:nowrap}
+nav a:hover,nav a.on{color:#e6c98a}
+.btn{display:inline-block;background:var(--r);color:#fff!important;font:600 15px Inter,sans-serif;padding:11px 18px;border-radius:4px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn:hover{background:#83361d}
+.btn.ghost{background:none;color:var(--g)!important;box-shadow:inset 0 0 0 2px var(--g)}
+.btn.ghost:hover{background:#eee5cf}
+.burger{display:none;cursor:pointer;padding:8px}
+.burger i{display:block;width:24px;height:2.5px;background:#efe7d3;margin:5px 0;border-radius:2px}
+.paper{background:var(--paper);padding:32px 36px;box-shadow:0 2px 0 rgba(0,0,0,.1),0 10px 22px rgba(60,40,10,.16)}
+.kick{font:500 12.5px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+h1{font-weight:500;font-size:clamp(28px,4.2vw,40px);line-height:1.14;color:var(--g);margin-bottom:16px}
+h2{font-weight:600;font-size:22px;line-height:1.25;color:var(--g);margin-bottom:8px}
+.desk{display:grid;grid-template-columns:1.55fr 1fr;gap:30px;padding-top:34px;padding-bottom:10px;align-items:start}
+.tilt{transform:rotate(-.5deg)}
+.paper p{margin-bottom:14px}
+.q{font-style:italic;color:var(--g);border-left:4px solid var(--r);padding-left:16px;font-size:20px;line-height:1.4}
+.sig{font-family:Caveat,cursive;font-size:44px;color:var(--g);line-height:1;margin:6px 0 16px}
+.sig small{display:block;font:13.5px Inter,sans-serif;color:var(--mut);margin-top:6px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.side{display:flex;flex-direction:column;gap:24px}
+.snap{background:#fff;padding:10px 10px 8px;box-shadow:0 8px 18px rgba(60,40,10,.22);transform:rotate(2deg)}
+.snap figcaption{font-family:Caveat,cursive;font-size:22px;text-align:center;padding-top:4px;color:#3a352b}
+.photo{position:relative;aspect-ratio:4/3;background:linear-gradient(160deg,#d6b98a,#93a063 50%,#44583a);overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo .tag{position:absolute;left:10px;bottom:10px;font:12px Inter,sans-serif;color:#fff;background:rgba(0,0,0,.36);padding:3px 8px;border-radius:6px}
+.note{background:var(--paper);padding:20px 22px;font:14.5px/1.5 Inter,sans-serif;color:var(--mut);box-shadow:0 4px 12px rgba(60,40,10,.15)}
+.note dl div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dotted var(--line)}
+.note dd{color:var(--ink);font-weight:600;text-align:right}
+.more{display:inline-block;margin-top:10px;color:var(--r);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-top:30px}
+.card{background:var(--paper);text-decoration:none;box-shadow:0 4px 12px rgba(60,40,10,.15);display:block;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.card b{display:block;font-size:19px;color:var(--g);padding:14px 18px 0}
+.card span{display:block;font:14.5px/1.5 Inter,sans-serif;color:var(--mut);padding:2px 18px 18px}
+.card .photo .tag{display:block}
+.bulk{display:grid;grid-template-columns:1fr 1.5fr;gap:36px;margin-top:34px;font-family:Inter,sans-serif}
+.bulk h2{font-family:Lora,serif}
+.lead{font-size:14.5px;color:var(--mut);margin-bottom:8px!important}
+.bar{display:grid;grid-template-columns:110px 1fr 96px;gap:10px;align-items:center;font-size:15px;font-weight:600;padding:7px 0}
+.bar .t{height:16px;background:#e7dcc3;border-radius:3px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--g)}
+.bar span:last-child{text-align:right;white-space:nowrap}
+.bar small{font-weight:400;color:var(--mut);font-size:12.5px}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:1fr 1fr;gap:16px 26px;margin-top:6px}
+.steps li{counter-increment:s;position:relative;padding-left:36px;font-size:14.5px;line-height:1.5;color:var(--mut)}
+.steps li:before{content:counter(s);position:absolute;left:0;top:-6px;font-weight:700;font-size:28px;color:var(--r)}
+.steps b{display:block;color:var(--ink);font-size:16px}
+.bulkcta{grid-column:1/-1;margin:0!important}
+.strip{background:var(--g);color:#e9e2cf;padding-top:22px;padding-bottom:22px;margin-top:34px;margin-bottom:40px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:24px;align-items:center;font:14.5px/1.5 Inter,sans-serif;padding-left:30px;padding-right:30px}
+.strip b{display:block;font-family:Lora,serif;font-size:19px;color:#fff}
+.pagehead{padding-top:40px;padding-bottom:22px}
+.pagehead .kick{color:#4a4336}
+.pagehead h1{font-size:clamp(30px,5vw,46px);margin-bottom:8px}
+.pagehead p{font-size:19px;max-width:720px;color:#3d372c}
+.two{display:grid;grid-template-columns:1.55fr 1fr;gap:30px;align-items:start}
+.two.even{grid-template-columns:1fr 1fr}
+.two + .two,.two + .visit,.trio + .visit,.bundles + .visit,.faq + .visit,.bulk + .two{margin-top:30px}
+.prose h2{margin-top:18px}.prose h2:first-of-type{margin-top:14px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.trio .paper,.bundle{padding:24px 26px}
+.trio p,.visit p,.fine{font:15px/1.55 Inter,sans-serif;color:var(--mut)}
+.visit{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:40px}
+.visit p{margin-bottom:0}
+main > .visit:last-child,main > .two:last-child{margin-bottom:44px}
+.prices{width:100%;border-collapse:collapse;font:15.5px Inter,sans-serif;margin:6px 0 12px}
+.prices th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding:6px 0;border-bottom:2px solid var(--ink)}
+.prices td{padding:9px 0;border-bottom:1px dotted var(--line)}
+.prices td:nth-child(2){color:var(--mut);font-size:14px}
+.prices td:last-child,.prices th:last-child{text-align:right;font-weight:700;color:var(--r)}
+.prices th:last-child{color:var(--mut)}
+.bundles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.bundle{position:relative}
+.bundle .kick{margin-bottom:4px;color:var(--r)}
+.bundle .price{position:absolute;right:22px;top:20px;font:700 26px Inter,sans-serif;color:var(--g)}
+.bundle h2{padding-right:70px}
+.bundle ul{list-style:none;font:15px/1.5 Inter,sans-serif;color:var(--mut)}
+.bundle li{padding:6px 0;border-top:1px dotted var(--line)}
+.faq{display:grid;gap:22px}
+.faq .paper{padding:24px 30px}
+details{border-top:1px dotted var(--line);font-family:Inter,sans-serif}
+summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:16px}
+details p{font-size:15.5px;color:var(--mut);padding-bottom:6px}
+.form{display:grid;gap:16px;font-family:Inter,sans-serif}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form input,.form select,.form textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);width:100%}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--g);border-color:var(--g)}
+.form .btn{justify-self:start}
+.sent{font-size:15px;color:#8a5a00;background:#fff7e0;border:1px dashed #d9a93c;border-radius:6px;padding:8px 12px;margin:0!important}
+footer{background:#2a2620;color:#cfc5ae;font:14.5px/1.6 Inter,sans-serif;padding:34px 0 22px}
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.foot b{display:block;font-family:Lora,serif;font-size:17px;color:#fff;margin-bottom:4px}
+.copy{margin-top:22px;padding-top:14px;border-top:1px solid #4a4438;font-size:13px}
+.callbar{display:none}
+@media (max-width:900px){
+ .burger{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--g);flex-direction:column;align-items:stretch;gap:0;padding:6px 20px 18px;border-top:1px solid rgba(255,255,255,.15)}
+ #m:checked ~ nav{display:flex}
+ nav a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:16px}
+ nav a.btn{margin-top:14px;text-align:center;border:0}
+ .top .bar-top{position:relative}
+ .desk,.two,.two.even,.bulk{grid-template-columns:1fr}
+ .cards,.trio,.bundles,.foot{grid-template-columns:1fr}
+ .strip{grid-template-columns:1fr;margin-left:20px;margin-right:20px}
+ .side{flex-direction:column}
+ .snap{max-width:420px;margin:0 auto;width:100%}
+ .visit{flex-direction:column;align-items:flex-start}
+ .tilt,.snap{transform:none}
+}
+@media (max-width:560px){
+ body{font-size:16px;padding-bottom:56px}
+ .paper{padding:24px 20px}
+ .logo{font-size:16px}.logo small{display:none}
+ .steps{grid-template-columns:1fr}
+ .bar{grid-template-columns:96px 1fr 88px;font-size:14px}
+ .sig{font-size:38px}
+ .callbar{display:block;position:fixed;left:0;right:0;bottom:0;background:var(--r);color:#fff;text-align:center;font:700 17px Inter,sans-serif;padding:15px;text-decoration:none;z-index:6}
+}
+.demo a{color:#8a5a00;font-weight:700}
+</style></head><body>
+<div class="demo">Demo concept prepared by Eric Johnson, <a href="https://iowacitywebsiteguy.com/">Iowa City Website Guy</a>. This is not the farm's live website.</div>
+<header class="top"><div class="wrap bar-top">
+<a class="logo" href="index.html">Johnson Heritage Land &amp; Livestock <small>since 1858</small></a>
+<input type="checkbox" id="m" hidden><label for="m" class="burger" aria-label="Menu"><i></i><i></i><i></i></label>
+<nav><a href="story.html" class=on>Our story</a><a href="pricing.html">Beef &amp; lamb</a><a href="bundles.html">Bundles</a><a href="bulk.html">Bulk orders</a><a href="consulting.html">Consulting</a><a href="faqs.html">FAQs</a><a class="btn" href="contact.html">Write back</a></nav></div></header>
+<main><section class="wrap pagehead"><div class="kick">Our story</div><h1>Six generations on the same Iowa ground.</h1><p>The Johnson family has farmed this land outside Fairfield since 1858. Kris is the sixth generation.</p></section>
+<section class="wrap two">
+<article class="paper prose">
+<span class="todo">Placeholder: your full Our Story text moves here as you wrote it. Below is a short summary of the facts on your current page.</span>
+<h2>Growing up here</h2><p>Kris Johnson grew up on the family farm in Jefferson County. After time away, including Colorado and Central College in Pella, he finished undergraduate degrees in environmental science and sociology.</p>
+<h2>Learning the work</h2><p>He spent seven years managing the student farm at Maharishi University, then earned a master's degree in regenerative organic agriculture with an emphasis on rotational grazing.</p>
+<h2>Coming home</h2><p>In 2020 Kris started Johnson Heritage Land &amp; Livestock on the land his family has farmed for over 165 years.</p>
+<p class="q">“I believe good farming grows more than just food. It grows trust.”</p><div class="sig">Kris Johnson<small>Kristofor R. Johnson, Johnson Heritage Land and Livestock</small></div>
+</article>
+<aside class="side"><figure class="snap"><div class="photo "><span class="tag">Photo: Kris on the farm</span><img src="https://jhllfarm.com/wp-content/uploads/2025/07/kris-johnson-farm.jpg" alt="Kris on the farm" loading="lazy" onerror="this.remove()"></div><figcaption>Sixth generation</figcaption></figure>
+<div class="note"><h2>Since 1858</h2><dl><div><dt>Family on the land</dt><dd>165+ years</dd></div><div><dt>Generation</dt><dd>Sixth</dd></div><div><dt>Business started</dt><dd>2020</dd></div><div><dt>Where</dt><dd>Outside Fairfield, IA</dd></div></dl></div></aside>
+</section>
+<section class="wrap trio">
+<div class="paper"><h2>100% grass fed</h2><p>Cattle and sheep eat pasture and hay. No grain. They have free-choice mineral and salt.</p></div>
+<div class="paper"><h2>Hormones and antibiotics</h2><p>No added hormones. Antibiotics are used only in rare, extreme cases.</p><span class="todo">Placeholder: your exact wording on antibiotics, from your current page</span></div>
+<div class="paper"><h2>Regenerative agriculture</h2><p>The farm is regeneratively managed, with rotational grazing at the center of how the pastures are cared for.</p></div>
+</section>
+<section class="wrap paper visit"><div><h2>Visit us</h2><p>Farm visits are welcome by arrangement. A couple of times a year we host a lamb roast potluck.</p><span class="todo">Placeholder: dates for the next potluck or visit day. Workshops, internships and farm stays can be added here when they're ready.</span></div><a class="btn" href="contact.html">Ask about a visit</a></section>
+</main>
+<footer><div class="wrap foot">
+<div><b>Johnson Heritage Land &amp; Livestock</b>Fairfield, Iowa · Jefferson County<br>Sixth generation, farming since 1858</div>
+<div><b>Reach out</b><a href="tel:+16419196323">(641) 919-6323</a><br>Monday to Saturday, 8am to 6pm<span class="todo">Placeholder: email address and social links, if you'd like them listed</span></div>
+<div><b>Find us</b>Fairfield Farmers Market<br>Most Saturdays 8am to 1pm, May through October</div>
+</div><div class="wrap copy">© 2026 Johnson Heritage Land &amp; Livestock</div></footer>
+<a class="callbar" href="tel:+16419196323">Call (641) 919-6323</a>
+</body></html>
