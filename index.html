@@ -186,6 +186,7 @@ h2 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -
 }
 .step-body { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 
+.people { display: flex; flex-direction: column; gap: 48px; }
 .about { display: flex; flex-wrap: wrap; gap: 28px 40px; }
 .photo-slot { width: 200px; height: 200px; flex-shrink: 0; }
 .photo { object-fit: cover; border-radius: 6px; }
@@ -414,12 +415,22 @@ h2 { font-size: clamp(2.5rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -
   <section class="section section-alt" id="about" aria-labelledby="about-title">
     <div class="wrap">
       <h2 id="about-title">Who are you?</h2>
+      <div class="people">
       <div class="about">
         <img class="photo-slot photo" src="eric.jpg" alt="Eric Johnson" width="200" height="200">
         <div class="about-text">
           <p class="about-name">I'm Eric Johnson.</p>
           <p class="item-text">I'm a web developer with more than 20 years of experience. I've worked at ACT, the University of Iowa and Integrated DNA Technologies in Coralville. I've lived in the Iowa City area for 25 years, graduated from the University of Iowa, and volunteer with Iowa City Climate Advocates.</p>
         </div>
+      </div>
+      <div class="about" id="jenna">
+        <div class="photo-slot placeholder-box" role="img" aria-label="Photo of Jenna Hammerich coming soon">Placeholder: photo of Jenna</div>
+        <div class="about-text">
+          <p class="about-name">And my wife, Jenna Hammerich.</p>
+          <p class="item-text">Jenna has been a professional copy editor for 25 years. She has an MFA in Nonfiction Writing from the University of Iowa and edits for a Pulitzer Prize-winning author. She'll help you write website copy that fits your needs.</p>
+          <p class="placeholder">Placeholder: Jenna's hobby will go here.</p>
+        </div>
+      </div>
       </div>
     </div>
   </section>
