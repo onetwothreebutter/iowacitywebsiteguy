@@ -8,12 +8,15 @@ Static site for Iowa City Website Guy. Plain HTML, no build step.
 
 ## Tests
 
-End-to-end tests use Playwright and run on GitHub Actions on every push.
+End-to-end tests use Playwright and run on GitHub Actions on every push and pull request.
+
+- `tests/contact-form.spec.js`: the contact form, thanks page, work cards, favicons
+- `tests/site-health.spec.js`: on every page (homepage, thanks, coffee sample, all farm demo pages): no broken links, images or anchors to this site; no sideways scrolling at 375px wide; an axe-core accessibility scan (WCAG 2.1 A and AA). Add new pages to `PAGES` in that file.
 
 ```sh
 npm install
 npx playwright install chromium
-npm test                      # contact form tests, FormSubmit mocked (no email sent)
+npm test                      # all tests above, FormSubmit mocked (no email sent)
 LIVE_URL=https://iowacitywebsiteguy.com npm run test:live   # submits the real form, sends a real email
 ```
 

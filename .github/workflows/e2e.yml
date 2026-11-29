@@ -26,7 +26,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx playwright install --with-deps chromium
-      - name: Contact form tests (FormSubmit mocked)
+      - name: All tests (FormSubmit mocked)
         run: npx playwright test
       - name: Live contact form test
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.live }}
