@@ -81,14 +81,13 @@ test('Brightfield case study card shows its image and links out', async ({ page 
   expect(loaded).toBeGreaterThan(0);
 });
 
-test('coffee sample card is labeled as a sample and opens the sample site', async ({ page }) => {
+test('Habitat Solar card shows its image and links out', async ({ page }) => {
   await page.goto('/');
-  const card = page.locator('#work .work-card').filter({ hasText: 'Little Bend Coffee' });
-  await expect(card.getByText('Sample site')).toBeVisible();
-  const link = card.getByRole('link', { name: 'Little Bend Coffee' });
-  await expect(link).toHaveAttribute('href', 'samples/coffee/');
-  await page.goto('/samples/coffee/');
-  await expect(page.getByText('Little Bend Coffee is a made-up business')).toBeVisible();
+  const card = page.locator('#work .work-card').filter({ hasText: 'Habitat Solar' });
+  await expect(card.getByRole('link', { name: 'Habitat Solar' })).toHaveAttribute('href', 'https://habitatsolar.org');
+  const loaded = await card.locator('img').evaluate(async (img) => { img.loading = 'eager'; await img.decode(); return img.naturalWidth; });
+  expect(loaded).toBeGreaterThan(0);
+  await expect(page.locator('#work')).not.toContainText('Little Bend Coffee');
 });
 
 test('farm demo card is labeled as a demo and opens the demo site', async ({ page }) => {
