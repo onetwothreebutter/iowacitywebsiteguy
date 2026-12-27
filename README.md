@@ -3,6 +3,7 @@
 Static site for Iowa City Website Guy. Plain HTML, no build step.
 
 - `index.html`, `eric.jpg`: the homepage
+- `computer-help/`: in-home computer help page, with its own share image
 - `samples/coffee/`: a labeled sample site for a made-up coffee shop
 - `demos/jhll-farm/`: a labeled, noindex demo redesign for a prospect (Johnson Heritage Land & Livestock), eight static pages
 

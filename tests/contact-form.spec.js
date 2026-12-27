@@ -108,3 +108,26 @@ test('share card and favicons are present', async ({ page, request }) => {
     expect((await request.get(file)).status(), file).toBe(200);
   }
 });
+
+test('computer help form sends with its own subject and lands on the thanks page', async ({ page }) => {
+  const sent = await mockFormSubmit(page);
+  await page.goto('/computer-help/');
+  await page.getByLabel('Your name').fill('Test Person');
+  await page.getByLabel('Phone or email').fill('319-555-0100');
+  await page.getByLabel('Your town').fill('Coralville');
+  await page.getByLabel('What do you need help with?').fill('Printer');
+  await page.getByRole('button', { name: 'Ask Eric for help' }).click();
+  await expect(page).toHaveURL(/\/thanks\.html$/);
+  expect(sent).toHaveLength(1);
+  expect(sent[0].fields).toMatchObject({
+    _subject: 'Home computer help request from iowacitywebsiteguy.com',
+    name: 'Test Person', contact: '319-555-0100', town: 'Coralville', message: 'Printer',
+  });
+});
+
+test('homepage links to computer help, which has its own share image', async ({ page, request }) => {
+  await page.goto('/');
+  await page.getByRole('link', { name: 'I do that too.' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Computer trouble?');
+  expect((await request.get('/computer-help/share.png')).status()).toBe(200);
+});
