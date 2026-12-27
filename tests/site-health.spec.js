@@ -6,6 +6,7 @@ const AxeBuilder = require('@axe-core/playwright').default;
 const PAGES = [
   '/',
   '/thanks.html',
+  '/computer-help/',
   '/samples/coffee/',
   '/demos/jhll-farm/',
   '/demos/jhll-farm/story.html',
