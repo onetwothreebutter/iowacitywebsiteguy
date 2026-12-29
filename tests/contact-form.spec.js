@@ -128,6 +128,6 @@ test('computer help form sends with its own subject and lands on the thanks page
 test('homepage links to computer help, which has its own share image', async ({ page, request }) => {
   await page.goto('/');
   await page.getByRole('link', { name: 'I do that too.' }).click();
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Computer trouble?');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Tech trouble?');
   expect((await request.get('/computer-help/share.png')).status()).toBe(200);
 });
