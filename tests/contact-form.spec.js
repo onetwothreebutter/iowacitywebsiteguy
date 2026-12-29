@@ -111,7 +111,7 @@ test('share card and favicons are present', async ({ page, request }) => {
 
 test('computer help form sends with its own subject and lands on the thanks page', async ({ page }) => {
   const sent = await mockFormSubmit(page);
-  await page.goto('/computer-help/');
+  await page.goto('/tech-help/');
   await page.getByLabel('Your name').fill('Test Person');
   await page.getByLabel('Phone or email').fill('319-555-0100');
   await page.getByLabel('Your town').fill('Coralville');
@@ -129,5 +129,14 @@ test('homepage links to computer help, which has its own share image', async ({ 
   await page.goto('/');
   await page.getByRole('link', { name: 'I do that too.' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Tech trouble?');
-  expect((await request.get('/computer-help/share.png')).status()).toBe(200);
+  expect((await request.get('/tech-help/share.png')).status()).toBe(200);
 });
+
+// The old address is in the QR code on printed flyers, so it has to keep working.
+for (const old of ['/computer-help', '/computer-help/']) {
+  test(`${old} redirects to the tech help page`, async ({ page }) => {
+    await page.goto(old);
+    await expect(page).toHaveURL(/\/tech-help\/$/);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Tech trouble?');
+  });
+}
